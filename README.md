@@ -707,7 +707,7 @@
 - [MithrilJS/mithril.js](https://github.com/MithrilJS/mithril.js) - A JavaScript Framework for Building Brilliant Applications
 - [zouhir/lqip-loader](https://github.com/zouhir/lqip-loader) - Low Quality Image Placeholders (LQIP) for Webpack
 - [gajus/usus](https://github.com/gajus/usus) - Webpage pre-rendering service. ⚡️
-- [thom4parisot/crx](https://github.com/thom4parisot/crx) - A node.js command line app for packing Google Chrome extensions.
+- [thom4parisot/crx](https://github.com/thom4parisot/crx) - 0-dependency npm module for packaging/signing Google Chrome extensions.
 - [grab/front-end-guide](https://github.com/grab/front-end-guide) - 📚 Study guide and introduction to the modern front end stack.
 - [google/tracing-framework](https://github.com/google/tracing-framework) - Web Tracing Framework libraries and extensions.
 - [softvis/churn-charts](https://github.com/softvis/churn-charts) - Visualisations to analyse code churn based on Git logs
@@ -1819,7 +1819,6 @@
 - [iwasrobbed/Rails3-S3-Uploader-Plupload](https://github.com/iwasrobbed/Rails3-S3-Uploader-Plupload) - Rails 3 direct upload to Amazon S3 using Plupload
 - [kowsik/dyno-blitzer](https://github.com/kowsik/dyno-blitzer) - Scale up Heroku dynos with interleaved load tests to find out how many dynos you need
 - [maid/maid](https://github.com/maid/maid) - Be lazy.  Let Maid clean up after you, based on rules you define.  Think of it as "Hazel for hackers".
-- [customink/stoplight](https://github.com/customink/stoplight) - Hook it up to your builds and see their status from anywhere in the room
 - [jondot/mongoid-devise-starter-app](https://github.com/jondot/mongoid-devise-starter-app) - rails 3 starter app that includes mongoid, devise and more. including productivity boosters (see below)
 - [websterclay/knife-github-cookbooks](https://github.com/websterclay/knife-github-cookbooks) - A knife plugin facilitating installing, updating, and tracking Chef cookbooks found on Github.
 - [jedi4ever/sahara](https://github.com/jedi4ever/sahara) - a plugin for vagrant that allows you manage a sandbox state
@@ -1909,7 +1908,7 @@
 - [wealthfolio/wealthfolio](https://github.com/wealthfolio/wealthfolio) - A beautiful, private, local-first personal finance tracker. Investments, net worth, spending, and simulations.
 - [Eventual-Inc/Daft](https://github.com/Eventual-Inc/Daft) - High-performance data engine for AI and multimodal workloads. Process images, audio, video, and structured data at any scale
 - [tracel-ai/burn](https://github.com/tracel-ai/burn) - Burn is a next generation tensor library and Deep Learning Framework that doesn't compromise on flexibility, efficiency and portability.
-- [dotenvx/dotenvx](https://github.com/dotenvx/dotenvx) - the secure dotenv—from the creator of `dotenv`
+- [dotenvx/dotenvx](https://github.com/dotenvx/dotenvx) - Secure Dotenv—from the creator of `dotenv`
 - [GlareDB/glaredb](https://github.com/GlareDB/glaredb) - GlareDB: A light and fast SQL database for analytics
 - [apache/datafusion](https://github.com/apache/datafusion) - Apache DataFusion SQL Query Engine
 - [o2sh/onefetch](https://github.com/o2sh/onefetch) - Command-line Git information tool
